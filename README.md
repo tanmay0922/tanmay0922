@@ -5,10 +5,10 @@
 </p>
 
 <p align="center">
-  <a href="https://tanmayupadhyay.is-a.dev" target="_blank">
+  <a href="https://tanmay0922.github.io" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="https://tanmayupadhyay.is-a.dev/Tanmay_Upadhyay_Resume.pdf" target="_blank">
+  <a href="https://tanmay0922.github.io/Tanmay_Upadhyay_Resume.pdf" target="_blank">
     <img src="https://img.shields.io/badge/Resume-06B6D4?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" />
   </a>
   <a href="https://www.linkedin.com/in/tanmay-upadhyay-0b884b203/" target="_blank">
@@ -97,7 +97,7 @@
 | [smart-file-qa](https://github.com/tanmay0922/smart-file-qa) | Ask questions about uploaded documents and export the answers as PDF reports | React · FastAPI |
 | [Human-activity-recognition](https://github.com/tanmay0922/Human-activity-recognition) | LSTM RNN classifying 6 activities from smartphone sensors at 91% accuracy | Python · TensorFlow |
 
-➡️ More on my [portfolio](https://tanmayupadhyay.is-a.dev).
+➡️ More on my [portfolio](https://tanmay0922.github.io).
 
 ---
 
